@@ -39,7 +39,7 @@
   <thead>
     <tr>
       <th>名称</th><th>分類ID</th><th>分類軸</th><th>レイヤー</th><th>対象媒体</th>
-      <th>定義・範囲</th><th>企画・演出への使い方</th><th>別名・表記揺れ</th>
+      <th>定義・範囲</th><th>別名・表記揺れ</th>
     </tr>
   </thead>
   <tbody id="tbody"></tbody>
@@ -79,7 +79,6 @@ function render() {
     '<td>' + esc(r['レイヤー']) + '</td>' +
     '<td>' + esc(Array.isArray(r['対象媒体']) ? r['対象媒体'].join(' / ') : r['対象媒体']) + '</td>' +
     '<td>' + esc(r['定義・範囲']) + '</td>' +
-    '<td>' + esc(r['企画・演出への使い方']) + '</td>' +
     '<td>' + esc(r['別名・表記揺れ']) + '</td>' +
     '</tr>').join('');
   count.textContent = filtered.length + ' / ' + rows.length + ' 件';
