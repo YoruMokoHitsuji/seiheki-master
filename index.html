@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性癖マスタ｜Reader Appeal</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; margin: 1.5rem; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin: 0 0 .3rem; }
+  .sub { color: #888; margin-bottom: 1rem; font-size: .9rem; }
+  .controls { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; margin-bottom: .8rem; }
+  .controls input[type="search"] { padding: .45rem .6rem; font-size: 1rem; min-width: 16rem; }
+  .controls select { padding: .45rem; font-size: 1rem; }
+  #count { font-size: .9rem; color: #888; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+  th, td { border: 1px solid #9996; padding: .35rem .5rem; vertical-align: top; text-align: left; }
+  th { position: sticky; top: 0; background: Canvas; white-space: nowrap; }
+  td.id, td.axis { white-space: nowrap; }
+  td.name { font-weight: 600; white-space: nowrap; }
+  .err { color: #c00; }
+</style>
+</head>
+<body>
+<h1>性癖マスタ｜Reader Appeal</h1>
+<div class="sub">読者に刺さる要素（性癖・訴求ポイント）の分類マスタデータ</div>
+
+<div class="controls">
+  <input type="search" id="q" placeholder="名称・別名・定義で検索">
+  <select id="axis">
+    <option value="">すべての分類軸</option>
+  </select>
+  <span id="count"></span>
+</div>
+
+<div class="tablewrap">
+<table>
+  <thead>
+    <tr>
+      <th>名称</th><th>分類ID</th><th>分類軸</th><th>レイヤー</th><th>対象媒体</th>
+      <th>定義・範囲</th><th>企画・演出への使い方</th><th>別名・表記揺れ</th>
+    </tr>
+  </thead>
+  <tbody id="tbody"></tbody>
+</table>
+</div>
+<p id="msg"></p>
+
+<script>
+"use strict";
+let rows = [];
+const tbody = document.getElementById('tbody');
+const q = document.getElementById('q');
+const axisSel = document.getElementById('axis');
+const count = document.getElementById('count');
+const msg = document.getElementById('msg');
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function render() {
+  const needle = q.value.trim();
+  const axis = axisSel.value;
+  const filtered = rows.filter(r => {
+    if (axis && r['分類軸'] !== axis) return false;
+    if (needle) {
+      const hay = [r['名称'], r['別名・表記揺れ'], r['定義・範囲'], r['分類ID']].join(' ');
+      if (!hay.includes(needle)) return false;
+    }
+    return true;
+  });
+  tbody.innerHTML = filtered.map(r =>
+    '<tr>' +
+    '<td class="name">' + esc(r['名称']) + '</td>' +
+    '<td class="id">' + esc(r['分類ID']) + '</td>' +
+    '<td class="axis">' + esc(r['分類軸']) + '</td>' +
+    '<td>' + esc(r['レイヤー']) + '</td>' +
+    '<td>' + esc(Array.isArray(r['対象媒体']) ? r['対象媒体'].join(' / ') : r['対象媒体']) + '</td>' +
+    '<td>' + esc(r['定義・範囲']) + '</td>' +
+    '<td>' + esc(r['企画・演出への使い方']) + '</td>' +
+    '<td>' + esc(r['別名・表記揺れ']) + '</td>' +
+    '</tr>').join('');
+  count.textContent = filtered.length + ' / ' + rows.length + ' 件';
+}
+
+fetch('data/seiheki-master.json')
+  .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+  .then(data => {
+    rows = data;
+    const axes = [...new Set(rows.map(r => r['分類軸']))].sort();
+    for (const a of axes) {
+      const opt = document.createElement('option');
+      opt.value = a; opt.textContent = a;
+      axisSel.appendChild(opt);
+    }
+    render();
+  })
+  .catch(e => { msg.innerHTML = '<span class="err">データの読み込みに失敗しました: ' + esc(e.message) + '</span>'; });
+
+q.addEventListener('input', render);
+axisSel.addEventListener('change', render);
+</script>
+</body>
+</html>
