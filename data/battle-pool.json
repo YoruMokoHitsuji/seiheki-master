@@ -2010,7 +2010,7 @@
  {
   "id": "RA-07-092",
   "axis": "RA-07 外見・衣装",
-  "name": "女装・男の娘",
+  "name": "女装",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -4810,7 +4810,7 @@
  {
   "id": "RA-11-025",
   "axis": "RA-11 体型・身体属性",
-  "name": "褐色・日焼け",
+  "name": "日焼け跡",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -4930,7 +4930,7 @@
  {
   "id": "RA-12-001",
   "axis": "RA-12 道具・ギミック",
-  "name": "アイマスク・目隠し",
+  "name": "アイマスク",
   "treatment": "対象",
   "note": "",
   "intensity": null
