@@ -267,8 +267,8 @@
   "id": "RA-02-019",
   "axis": "RA-02 役割・力関係",
   "name": "逆転無し",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -2939,8 +2939,8 @@
   "id": "RA-08-024",
   "axis": "RA-08 関係性・状況",
   "name": "シリーズもの",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -3907,8 +3907,8 @@
   "id": "RA-09-041",
   "axis": "RA-09 行為・進行",
   "name": "本番なし",
-  "treatment": "対象",
-  "note": "むしろ床を下げる側",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": "弱"
  },
  {
@@ -4211,8 +4211,8 @@
   "id": "RA-09-079",
   "axis": "RA-09 行為・進行",
   "name": "ノーマルプレイ",
-  "treatment": "対象",
-  "note": "メタ寄り",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": "弱"
  },
  {
@@ -4651,8 +4651,8 @@
   "id": "RA-10-015",
   "axis": "RA-10 情緒・読後感",
   "name": "マニアック",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -4667,8 +4667,8 @@
   "id": "RA-10-017",
   "axis": "RA-10 情緒・読後感",
   "name": "フェチ",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -4715,8 +4715,8 @@
   "id": "RA-10-023",
   "axis": "RA-10 情緒・読後感",
   "name": "体験談",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -4811,16 +4811,16 @@
   "id": "RA-10-035",
   "axis": "RA-10 情緒・読後感",
   "name": "ソフトエッチ",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-10-036",
   "axis": "RA-10 情緒・読後感",
   "name": "睡眠導入",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "商品分類レイヤーのため対象外",
   "intensity": null
  },
  {
