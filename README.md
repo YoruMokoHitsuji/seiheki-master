@@ -1,7 +1,7 @@
 # 性癖マスタ｜Reader Appeal
 
 同人漫画の制作・企画のために、「読者に刺さる要素（性癖・訴求ポイント）」を分類・整理したマスタデータです。
-全773要素を、14の分類軸（RA-01〜RA-14）と一意の分類ID（例：RA-07-166）で管理しています。
+全772要素を、14の分類軸（RA-01〜RA-14）と一意の分類ID（例：RA-07-166）で管理しています。
 
 - 閲覧用ページ：https://yorumokohitsuji.pages.dev/master（公式サイト。サイトのソースは別リポジトリで管理）
 - データ本体：[`data/seiheki-master.json`](data/seiheki-master.json) / [`data/seiheki-master.csv`](data/seiheki-master.csv)
