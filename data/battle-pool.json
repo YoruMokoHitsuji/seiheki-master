@@ -464,6 +464,30 @@
   "intensity": null
  },
  {
+  "id": "RA-02-045",
+  "axis": "RA-02 役割・力関係",
+  "name": "お姫様",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-02-046",
+  "axis": "RA-02 役割・力関係",
+  "name": "無理矢理",
+  "treatment": "条件付き・マイルド",
+  "note": "マイルドな表現にとどめます",
+  "intensity": null
+ },
+ {
+  "id": "RA-02-047",
+  "axis": "RA-02 役割・力関係",
+  "name": "ショタおね",
+  "treatment": "除外",
+  "note": "未成年を想起させる要素のため、対象外としています",
+  "intensity": null
+ },
+ {
   "id": "RA-03-001",
   "axis": "RA-03 身体部位",
   "name": "手首",
@@ -736,6 +760,46 @@
   "intensity": null
  },
  {
+  "id": "RA-03-035",
+  "axis": "RA-03 身体部位",
+  "name": "脇毛",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-03-036",
+  "axis": "RA-03 身体部位",
+  "name": "乳輪",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-03-037",
+  "axis": "RA-03 身体部位",
+  "name": "胸の谷間",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-03-038",
+  "axis": "RA-03 身体部位",
+  "name": "くびれ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-03-039",
+  "axis": "RA-03 身体部位",
+  "name": "喉元",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
   "id": "RA-04-001",
   "axis": "RA-04 感覚・質感",
   "name": "匂い",
@@ -915,6 +979,14 @@
   "id": "RA-04-023",
   "axis": "RA-04 感覚・質感",
   "name": "パンツの濡れシミ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-04-024",
+  "axis": "RA-04 感覚・質感",
+  "name": "濡れ感",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -1267,6 +1339,22 @@
   "id": "RA-06-018",
   "axis": "RA-06 声・文字",
   "name": "低音",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-06-019",
+  "axis": "RA-06 声・文字",
+  "name": "擬態語",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-06-020",
+  "axis": "RA-06 声・文字",
+  "name": "効果音",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -1827,14 +1915,6 @@
   "id": "RA-07-070",
   "axis": "RA-07 外見・衣装",
   "name": "着色強膜",
-  "treatment": "対象",
-  "note": "",
-  "intensity": null
- },
- {
-  "id": "RA-07-071",
-  "axis": "RA-07 外見・衣装",
-  "name": "ノーパンツ",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -2624,6 +2704,86 @@
   "intensity": null
  },
  {
+  "id": "RA-07-170",
+  "axis": "RA-07 外見・衣装",
+  "name": "浴衣",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-171",
+  "axis": "RA-07 外見・衣装",
+  "name": "ブルマ",
+  "treatment": "条件付き・コスプレ枠",
+  "note": "成人のコスプレ衣装としてのみ扱います",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-172",
+  "axis": "RA-07 外見・衣装",
+  "name": "魔女",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-173",
+  "axis": "RA-07 外見・衣装",
+  "name": "芸能人",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-174",
+  "axis": "RA-07 外見・衣装",
+  "name": "スポーツ選手",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-175",
+  "axis": "RA-07 外見・衣装",
+  "name": "格闘家",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-176",
+  "axis": "RA-07 外見・衣装",
+  "name": "刑事",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-177",
+  "axis": "RA-07 外見・衣装",
+  "name": "身長差",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-178",
+  "axis": "RA-07 外見・衣装",
+  "name": "マッチョ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-07-179",
+  "axis": "RA-07 外見・衣装",
+  "name": "MILF",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
   "id": "RA-08-001",
   "axis": "RA-08 関係性・状況",
   "name": "恋人同士",
@@ -3315,6 +3475,158 @@
   "id": "RA-08-088",
   "axis": "RA-08 関係性・状況",
   "name": "男子寮",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-089",
+  "axis": "RA-08 関係性・状況",
+  "name": "露出",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-090",
+  "axis": "RA-08 関係性・状況",
+  "name": "不倫",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-091",
+  "axis": "RA-08 関係性・状況",
+  "name": "ソープランド",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-092",
+  "axis": "RA-08 関係性・状況",
+  "name": "援交",
+  "treatment": "除外",
+  "note": "風俗の種類別カテゴリで扱うため、対象外としています",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-093",
+  "axis": "RA-08 関係性・状況",
+  "name": "義父",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-094",
+  "axis": "RA-08 関係性・状況",
+  "name": "銭湯",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-095",
+  "axis": "RA-08 関係性・状況",
+  "name": "お風呂",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-096",
+  "axis": "RA-08 関係性・状況",
+  "name": "同僚",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-097",
+  "axis": "RA-08 関係性・状況",
+  "name": "撮影",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-098",
+  "axis": "RA-08 関係性・状況",
+  "name": "新婚",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-099",
+  "axis": "RA-08 関係性・状況",
+  "name": "復縁",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-100",
+  "axis": "RA-08 関係性・状況",
+  "name": "略奪愛",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-101",
+  "axis": "RA-08 関係性・状況",
+  "name": "レズビアン",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-102",
+  "axis": "RA-08 関係性・状況",
+  "name": "二股",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-103",
+  "axis": "RA-08 関係性・状況",
+  "name": "ファッションヘルス",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-104",
+  "axis": "RA-08 関係性・状況",
+  "name": "デリバリーヘルス",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-105",
+  "axis": "RA-08 関係性・状況",
+  "name": "ピンサロ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-106",
+  "axis": "RA-08 関係性・状況",
+  "name": "オナクラ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-08-107",
+  "axis": "RA-08 関係性・状況",
+  "name": "メンズエステ",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -4200,6 +4512,70 @@
   "intensity": "強"
  },
  {
+  "id": "RA-09-113",
+  "axis": "RA-09 行為・進行",
+  "name": "孕ませ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": "中"
+ },
+ {
+  "id": "RA-09-114",
+  "axis": "RA-09 行為・進行",
+  "name": "のぞき",
+  "treatment": "対象",
+  "note": "",
+  "intensity": "中"
+ },
+ {
+  "id": "RA-09-115",
+  "axis": "RA-09 行為・進行",
+  "name": "着衣セックス",
+  "treatment": "対象",
+  "note": "",
+  "intensity": "強"
+ },
+ {
+  "id": "RA-09-116",
+  "axis": "RA-09 行為・進行",
+  "name": "ディープキス",
+  "treatment": "対象",
+  "note": "",
+  "intensity": "中"
+ },
+ {
+  "id": "RA-09-117",
+  "axis": "RA-09 行為・進行",
+  "name": "パイズリ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": "強"
+ },
+ {
+  "id": "RA-09-118",
+  "axis": "RA-09 行為・進行",
+  "name": "エイジプレイ",
+  "treatment": "条件付き",
+  "note": "成人の役作りとしてのみ扱います。年齢を下げる表現は使いません",
+  "intensity": "中"
+ },
+ {
+  "id": "RA-09-119",
+  "axis": "RA-09 行為・進行",
+  "name": "おむつプレイ",
+  "treatment": "条件付き",
+  "note": "排泄プレイの小物としてのみ扱います。幼児返りの文脈は使いません",
+  "intensity": "中"
+ },
+ {
+  "id": "RA-09-120",
+  "axis": "RA-09 行為・進行",
+  "name": "触手責め",
+  "treatment": "対象",
+  "note": "",
+  "intensity": "強"
+ },
+ {
   "id": "RA-10-001",
   "axis": "RA-10 情緒・読後感",
   "name": "あまあま",
@@ -4584,6 +4960,14 @@
   "intensity": null
  },
  {
+  "id": "RA-10-049",
+  "axis": "RA-10 情緒・読後感",
+  "name": "からかい",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
   "id": "RA-11-001",
   "axis": "RA-11 体型・身体属性",
   "name": "巨乳",
@@ -4896,6 +5280,54 @@
   "intensity": null
  },
  {
+  "id": "RA-11-040",
+  "axis": "RA-11 体型・身体属性",
+  "name": "長乳",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-11-041",
+  "axis": "RA-11 体型・身体属性",
+  "name": "複乳",
+  "treatment": "除外",
+  "note": "サークルの方針により対象外としています",
+  "intensity": null
+ },
+ {
+  "id": "RA-11-042",
+  "axis": "RA-11 体型・身体属性",
+  "name": "怪乳",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-11-043",
+  "axis": "RA-11 体型・身体属性",
+  "name": "包茎",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-11-044",
+  "axis": "RA-11 体型・身体属性",
+  "name": "中乳",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-11-045",
+  "axis": "RA-11 体型・身体属性",
+  "name": "魔乳",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
   "id": "RA-12-001",
   "axis": "RA-12 道具・ギミック",
   "name": "アイマスク",
@@ -5147,6 +5579,54 @@
   "id": "RA-12-032",
   "axis": "RA-12 道具・ギミック",
   "name": "ローター",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-12-033",
+  "axis": "RA-12 道具・ギミック",
+  "name": "蝋燭",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-12-034",
+  "axis": "RA-12 道具・ギミック",
+  "name": "縄",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-12-035",
+  "axis": "RA-12 道具・ギミック",
+  "name": "ボールギャグ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-12-036",
+  "axis": "RA-12 道具・ギミック",
+  "name": "注射器",
+  "treatment": "条件付き",
+  "note": "媚薬的なファンタジー表現に限ります",
+  "intensity": null
+ },
+ {
+  "id": "RA-12-037",
+  "axis": "RA-12 道具・ギミック",
+  "name": "チョーカー",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-12-038",
+  "axis": "RA-12 道具・ギミック",
+  "name": "手錠",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -5552,6 +6032,38 @@
   "intensity": null
  },
  {
+  "id": "RA-13-052",
+  "axis": "RA-13 世界観・特殊属性",
+  "name": "獣化",
+  "treatment": "除外",
+  "note": "獣そのものの姿になる要素は対象外です",
+  "intensity": null
+ },
+ {
+  "id": "RA-13-053",
+  "axis": "RA-13 世界観・特殊属性",
+  "name": "悪魔",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-13-054",
+  "axis": "RA-13 世界観・特殊属性",
+  "name": "キャットガール",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-13-055",
+  "axis": "RA-13 世界観・特殊属性",
+  "name": "巨大娘",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
   "id": "RA-14-001",
   "axis": "RA-14 性格・気質",
   "name": "クーデレ",
@@ -5859,6 +6371,30 @@
   "id": "RA-14-039",
   "axis": "RA-14 性格・気質",
   "name": "バイ",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-14-040",
+  "axis": "RA-14 性格・気質",
+  "name": "不思議ちゃん",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-14-041",
+  "axis": "RA-14 性格・気質",
+  "name": "地味",
+  "treatment": "対象",
+  "note": "",
+  "intensity": null
+ },
+ {
+  "id": "RA-14-042",
+  "axis": "RA-14 性格・気質",
+  "name": "気まぐれ",
   "treatment": "対象",
   "note": "",
   "intensity": null
