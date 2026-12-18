@@ -120,6 +120,14 @@
   "intensity": null
  },
  {
+  "id": "RA-01-017",
+  "axis": "RA-01 対象読者",
+  "name": "ロリ",
+  "treatment": "除外",
+  "note": "未成年を想起させる要素のため、対象外としています",
+  "intensity": null
+ },
+ {
   "id": "RA-02-001",
   "axis": "RA-02 役割・力関係",
   "name": "男性受け",
