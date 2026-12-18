@@ -1784,14 +1784,6 @@
   "intensity": null
  },
  {
-  "id": "RA-07-054",
-  "axis": "RA-07 外見・衣装",
-  "name": "魔女帽子",
-  "treatment": "対象",
-  "note": "",
-  "intensity": null
- },
- {
   "id": "RA-07-055",
   "axis": "RA-07 外見・衣装",
   "name": "縦ロール",
@@ -2882,7 +2874,7 @@
  {
   "id": "RA-08-013",
   "axis": "RA-08 関係性・状況",
-  "name": "寝取られ・NTR",
+  "name": "NTR",
   "treatment": "対象",
   "note": "",
   "intensity": null
@@ -2901,14 +2893,6 @@
   "name": "百合",
   "treatment": "対象",
   "note": "登場人物は成人同士として扱います",
-  "intensity": null
- },
- {
-  "id": "RA-08-017",
-  "axis": "RA-08 関係性・状況",
-  "name": "寝取られ",
-  "treatment": "対象",
-  "note": "",
   "intensity": null
  },
  {
@@ -5650,7 +5634,7 @@
  {
   "id": "RA-13-005",
   "axis": "RA-13 世界観・特殊属性",
-  "name": "性別変化・TS",
+  "name": "TS",
   "treatment": "リロール",
   "note": "もこひつじちゃんの回では引き直します",
   "intensity": null
