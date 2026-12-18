@@ -2019,8 +2019,8 @@
   "id": "RA-07-085",
   "axis": "RA-07 外見・衣装",
   "name": "お姉さん",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "主役自身の属性として自明な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -2971,8 +2971,8 @@
   "id": "RA-08-028",
   "axis": "RA-08 関係性・状況",
   "name": "近親もの",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3011,8 +3011,8 @@
   "id": "RA-08-035",
   "axis": "RA-08 関係性・状況",
   "name": "妹",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3115,8 +3115,8 @@
   "id": "RA-08-048",
   "axis": "RA-08 関係性・状況",
   "name": "実妹",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3171,8 +3171,8 @@
   "id": "RA-08-055",
   "axis": "RA-08 関係性・状況",
   "name": "姉妹",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3211,16 +3211,16 @@
   "id": "RA-08-060",
   "axis": "RA-08 関係性・状況",
   "name": "義妹",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
   "id": "RA-08-061",
   "axis": "RA-08 関係性・状況",
   "name": "実姉",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3283,16 +3283,16 @@
   "id": "RA-08-069",
   "axis": "RA-08 関係性・状況",
   "name": "義姉",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
   "id": "RA-08-070",
   "axis": "RA-08 関係性・状況",
   "name": "双子",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3339,8 +3339,8 @@
   "id": "RA-08-076",
   "axis": "RA-08 関係性・状況",
   "name": "兄",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3355,8 +3355,8 @@
   "id": "RA-08-078",
   "axis": "RA-08 関係性・状況",
   "name": "弟",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -3427,8 +3427,8 @@
   "id": "RA-08-087",
   "axis": "RA-08 関係性・状況",
   "name": "実兄",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "彼女の家族という特定の相手が必要な要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -4707,8 +4707,8 @@
   "id": "RA-10-022",
   "axis": "RA-10 情緒・読後感",
   "name": "健全",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "性描写のない内容を示す要素のため、対象外としています",
   "intensity": null
  },
  {
@@ -4731,8 +4731,8 @@
   "id": "RA-10-025",
   "axis": "RA-10 情緒・読後感",
   "name": "全年齢向け",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "除外",
+  "note": "性描写のない内容を示す要素のため、対象外としています",
   "intensity": null
  },
  {
