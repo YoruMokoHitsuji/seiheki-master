@@ -76,7 +76,7 @@
   "axis": "RA-01 対象読者",
   "name": "女主人公のみ",
   "treatment": "対象外（軸ごと除外）",
-  "note": "対象読者は性癖でなくメタ情報のため軸ごと除外",
+  "note": "対象読者は性癖でなくメタ情報のため軸ごと除外／物語・展開レイヤー",
   "intensity": null
  },
  {
@@ -108,7 +108,7 @@
   "axis": "RA-01 対象読者",
   "name": "ボーイズ",
   "treatment": "対象外（軸ごと除外）",
-  "note": "対象読者は性癖でなくメタ情報のため軸ごと除外",
+  "note": "対象読者は性癖でなくメタ情報のため軸ごと除外／物語・展開レイヤー",
   "intensity": null
  },
  {
@@ -139,88 +139,80 @@
   "id": "RA-02-003",
   "axis": "RA-02 役割・力関係",
   "name": "男性優位",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-004",
   "axis": "RA-02 役割・力関係",
   "name": "主導権逆転",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-005",
   "axis": "RA-02 役割・力関係",
   "name": "受け身",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-006",
   "axis": "RA-02 役割・力関係",
   "name": "対等な駆け引き",
-  "treatment": "対象",
-  "note": "",
-  "intensity": null
- },
- {
-  "id": "RA-02-007",
-  "axis": "RA-02 役割・力関係",
-  "name": "言葉による主導",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-008",
   "axis": "RA-02 役割・力関係",
   "name": "甘やかす側の主導",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-009",
   "axis": "RA-02 役割・力関係",
   "name": "主従ロール",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-010",
   "axis": "RA-02 役割・力関係",
   "name": "受け側の積極性",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-011",
   "axis": "RA-02 役割・力関係",
   "name": "年上主導",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-012",
   "axis": "RA-02 役割・力関係",
   "name": "年下主導",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
   "id": "RA-02-013",
   "axis": "RA-02 役割・力関係",
   "name": "立場と性格の逆転",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -355,8 +347,8 @@
   "id": "RA-02-030",
   "axis": "RA-02 役割・力関係",
   "name": "独占",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -3352,14 +3344,6 @@
   "intensity": "弱"
  },
  {
-  "id": "RA-09-004",
-  "axis": "RA-09 行為・進行",
-  "name": "視線の駆け引き",
-  "treatment": "対象",
-  "note": "",
-  "intensity": "弱"
- },
- {
   "id": "RA-09-005",
   "axis": "RA-09 行為・進行",
   "name": "キス",
@@ -4208,14 +4192,6 @@
   "intensity": "中"
  },
  {
-  "id": "RA-09-111",
-  "axis": "RA-09 行為・進行",
-  "name": "顔を使ってオナニー",
-  "treatment": "対象",
-  "note": "",
-  "intensity": "強"
- },
- {
   "id": "RA-09-112",
   "axis": "RA-09 行為・進行",
   "name": "相互オナニー",
@@ -4291,8 +4267,8 @@
   "id": "RA-10-009",
   "axis": "RA-10 情緒・読後感",
   "name": "強がり崩壊",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -4307,8 +4283,8 @@
   "id": "RA-10-011",
   "axis": "RA-10 情緒・読後感",
   "name": "余韻重視",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -4411,8 +4387,8 @@
   "id": "RA-10-024",
   "axis": "RA-10 情緒・読後感",
   "name": "オールハッピー",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
@@ -4428,7 +4404,7 @@
   "axis": "RA-10 情緒・読後感",
   "name": "超ひどい",
   "treatment": "除外",
-  "note": "過酷・ホラー寄りの作風は、サークルの方針により対象外です",
+  "note": "過酷・ホラー寄りの作風は、サークルの方針により対象外です／物語・展開レイヤー",
   "intensity": null
  },
  {
@@ -4563,8 +4539,8 @@
   "id": "RA-10-043",
   "axis": "RA-10 情緒・読後感",
   "name": "寝取られない",
-  "treatment": "対象",
-  "note": "",
+  "treatment": "対象外",
+  "note": "物語・展開レイヤーのため対象外",
   "intensity": null
  },
  {
