@@ -763,8 +763,8 @@
     "id": "RA-03-034",
     "axis": "RA-03 身体部位",
     "name": "雄っぱい",
-    "treatment": "対象",
-    "note": "",
+    "treatment": "対象外",
+    "note": "BL寄りのため、サークルの運用対象外",
     "intensity": null
   },
   {
