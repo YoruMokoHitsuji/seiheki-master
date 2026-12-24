@@ -2776,6 +2776,118 @@
     "intensity": null
   },
   {
+    "id": "RA-07-180",
+    "axis": "RA-07 外見・衣装",
+    "name": "コルセット",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-181",
+    "axis": "RA-07 外見・衣装",
+    "name": "イブニングドレス",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-182",
+    "axis": "RA-07 外見・衣装",
+    "name": "巫女服",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-183",
+    "axis": "RA-07 外見・衣装",
+    "name": "ナース服",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-184",
+    "axis": "RA-07 外見・衣装",
+    "name": "ウェディングドレス",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-185",
+    "axis": "RA-07 外見・衣装",
+    "name": "踊り子衣装",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-186",
+    "axis": "RA-07 外見・衣装",
+    "name": "ビキニアーマー",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-187",
+    "axis": "RA-07 外見・衣装",
+    "name": "騎士・鎧衣装",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-188",
+    "axis": "RA-07 外見・衣装",
+    "name": "クリア素材（透明PVC・ビニール）",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-189",
+    "axis": "RA-07 外見・衣装",
+    "name": "パジャマ・部屋着",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-190",
+    "axis": "RA-07 外見・衣装",
+    "name": "タクティカル／傭兵系",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-191",
+    "axis": "RA-07 外見・衣装",
+    "name": "サイバーパンク・近未来衣装",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-192",
+    "axis": "RA-07 外見・衣装",
+    "name": "濡れ衣装",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
+    "id": "RA-07-193",
+    "axis": "RA-07 外見・衣装",
+    "name": "メカ娘・アンドロイド",
+    "treatment": "対象",
+    "note": "",
+    "intensity": null
+  },
+  {
     "id": "RA-08-001",
     "axis": "RA-08 関係性・状況",
     "name": "恋人同士",
